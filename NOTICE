@@ -1,0 +1,13 @@
+The Erdős–Oler conjecture in Lean 4
+
+The Lean files in OMAStatements/, OMAReductions/ and OMAProofs/ come from Left to Solve
+(https://github.com/lefttosolve2/open-math-agents), commit c40834d0c2b87d6f36c1ca4bc5e1a93d97cc97e7,
+under the Apache License 2.0:
+
+  Copyright 2026 Guillaume Baud and the Left to Solve contributors.
+
+Each file remains credited to its author; see the headers of the files and the credits in README.md.
+
+Changes made here: in OMAProofs/, the final theorem of each file was renamed, and 94 files were wrapped in a
+namespace of their own. The files in OMAStatements/ and OMAReductions/ are unchanged apart from their file names.
+ErdosOlerCombined.lean and the files in tools/ and verification/ were added.

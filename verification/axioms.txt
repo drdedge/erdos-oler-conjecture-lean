@@ -1,0 +1,5 @@
+erdos_oler_conjecture : ∀ (k : ℕ),
+  2 ≤ k →
+    OMA.S_wp_erdos_oler_conjecture.optSide (k * (k + 1) / 2 - 1) =
+      OMA.S_wp_erdos_oler_conjecture.optSide (k * (k + 1) / 2)
+'erdos_oler_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
